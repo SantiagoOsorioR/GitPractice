@@ -1,5 +1,5 @@
 
 def welcome():
     print("Welcome to the application!")
-    print("First Commit")
+    print("Second Commit")
 welcome
